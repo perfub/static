@@ -1,0 +1,179 @@
+{
+  "report": "aromabox-kits",
+  "generated_at": "2026-12-17T12:55:16Z",
+  "payload": {
+    "generated_at": "2026-12-17T15:55:16+03:00",
+    "duration_s": 194.7,
+    "source": "https://randewoo.ru",
+    "boxes": [
+      {
+        "sku": 900001,
+        "name": "Аромабокс Бренд A",
+        "url": "/product/aromaboks-900001",
+        "price": 2490,
+        "available": true,
+        "kind": "kit",
+        "kit_caption": "3 миниатюры",
+        "items": [
+          {"sku": 910001, "brand": "Бренд A", "name": "Аромат 1", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910002, "brand": "Бренд A", "name": "Аромат 2", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910003, "brand": "Бренд A", "name": "Аромат 3", "volume": "парфюмерная вода 1,5мл"}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900002,
+        "name": "Аромабокс Ассорти 1",
+        "url": "/product/aromaboks-900002",
+        "price": 2990,
+        "available": true,
+        "kind": "kit",
+        "kit_caption": "3 миниатюры",
+        "items": [
+          {"sku": 910004, "brand": "Бренд A", "name": "Аромат 4", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910005, "brand": "Бренд B", "name": "Аромат 5", "volume": "парфюмерная вода 1,5мл"},
+          {"sku": 910006, "brand": "Бренд C", "name": "Аромат 6", "volume": "туалетная вода 1,5мл"}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900003,
+        "name": "Аромабокс Ассорти 2",
+        "url": "/product/aromaboks-900003",
+        "price": 2790,
+        "available": false,
+        "kind": "kit",
+        "kit_caption": "2 миниатюры",
+        "items": [
+          {"sku": 910007, "brand": "Бренд A", "name": "Аромат 7", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910008, "brand": "Бренд D", "name": "Аромат 8", "volume": "духи 1мл"}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900004,
+        "name": "Набор Бренд B для него",
+        "url": "/product/nabor-900004",
+        "price": 3490,
+        "available": true,
+        "kind": "ready_set",
+        "kit_caption": null,
+        "items": [
+          {"sku": 910009, "brand": "Бренд B", "name": "Аромат 9", "volume": "парфюмерная вода 8мл"},
+          {"sku": 910010, "brand": "Бренд B", "name": "Аромат 10", "volume": "парфюмерная вода 8мл"},
+          {"sku": 910011, "brand": "Бренд B", "name": "Аромат 11", "volume": "парфюмерная вода 8мл"}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900005,
+        "name": "Аромабокс Бренд C",
+        "url": "/product/aromaboks-900005",
+        "price": 1990,
+        "available": true,
+        "kind": "kit",
+        "kit_caption": "2 миниатюры",
+        "items": [
+          {"sku": 910012, "brand": "Бренд C", "name": "Аромат 12", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910013, "brand": "Бренд C", "name": "Аромат 13", "volume": "туалетная вода 1,5мл"}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900006,
+        "name": "Аромабокс Ассорти 3",
+        "url": "/product/aromaboks-900006",
+        "price": null,
+        "available": null,
+        "kind": "kit",
+        "kit_caption": "2 миниатюры",
+        "items": [
+          {"sku": 910014, "brand": "Бренд B", "name": "Аромат 14", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910015, "brand": "Бренд E", "name": "Аромат 15", "volume": "туалетная вода 1,5мл"}
+        ],
+        "checked_at": "2026-12-16T21:52:01+03:00"
+      },
+      {
+        "sku": 900007,
+        "name": "Аромабокс Ассорти 4",
+        "url": "/product/aromaboks-900007",
+        "price": null,
+        "available": null,
+        "kind": null,
+        "kit_caption": null,
+        "items": [],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "sku": 900008,
+        "name": "Аромабокс Ассорти 5",
+        "url": "/product/aromaboks-900008",
+        "price": 2690,
+        "available": true,
+        "kind": "kit",
+        "kit_caption": "2 миниатюры",
+        "items": [
+          {"sku": 910016, "brand": "Бренд B", "name": "", "volume": "туалетная вода 1,5мл"},
+          {"sku": 910017, "brand": "Бренд C", "name": "Аромат 17", "volume": ""}
+        ],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      }
+    ],
+    "collections": [
+      {
+        "path": "/category/aromabox-brend-a",
+        "h1": "Аромабоксы с Бренд A",
+        "brand": "Бренд A",
+        "brand_in_boxes": true,
+        "total": 4,
+        "skus": [900001, 900005, 900007, 900099],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "path": "/category/aromabox-brend-c",
+        "h1": "Аромабоксы с Бренд C",
+        "brand": "Бренд C",
+        "brand_in_boxes": true,
+        "total": 3,
+        "skus": [900002, 900005, 900008],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "path": "/category/aromabox-brend-z",
+        "h1": "Аромабоксы с Бренд Z",
+        "brand": "Бренд Z",
+        "brand_in_boxes": false,
+        "total": 2,
+        "skus": [900001, 900004],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "path": "/category/aromabox-brend-e",
+        "h1": "Аромабоксы с Бренд E",
+        "brand": "Бренд E",
+        "brand_in_boxes": true,
+        "total": 1,
+        "skus": [900006],
+        "checked_at": "2026-12-16T21:52:01+03:00"
+      },
+      {
+        "path": "/category/aromabox-brend-d",
+        "h1": "Аромабоксы с Бренд D",
+        "brand": "Бренд D",
+        "brand_in_boxes": true,
+        "total": 3,
+        "skus": [900003, 900005],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      },
+      {
+        "path": "/category/aromabox-brend-x",
+        "h1": null,
+        "brand": null,
+        "brand_in_boxes": false,
+        "total": null,
+        "skus": [],
+        "checked_at": "2026-12-17T15:52:01+03:00"
+      }
+    ]
+  }
+}
