@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="401 4 120 120" fill="none">
+<mask id="ydm" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="401" y="4" width="120" height="120">
+<circle cx="461" cy="64" r="60" fill="white"/>
+</mask>
+<g mask="url(#ydm)">
+<rect x="401" y="4.00098" width="120" height="120" fill="url(#ydg0)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M536.809 11.2276C545.279 13.9518 549.848 22.9973 547.014 31.4312L516.473 122.329C513.639 130.763 504.476 135.392 496.006 132.668C487.536 129.943 482.967 120.898 485.801 112.464L496.02 82.0481L354.034 212.354L331.44 187.734L473.329 57.5171L442.424 65.0278C433.778 67.1289 425.157 61.802 423.168 53.1299C421.179 44.4578 426.576 35.7244 435.221 33.6233L525.793 11.6124C529.197 10.2551 533.071 10.0252 536.809 11.2276Z" fill="url(#ydg1)"/>
+</g>
+<defs>
+<linearGradient id="ydg0" x1="416.682" y1="24.1136" x2="502.932" y2="107.977" gradientUnits="userSpaceOnUse">
+<stop stop-color="#315BEA"/>
+<stop offset="1" stop-color="#2F2DD4"/>
+</linearGradient>
+<linearGradient id="ydg1" x1="357.364" y1="122.296" x2="599.409" y2="17.2957" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF01E"/>
+<stop offset="1" stop-color="#FFD21E"/>
+</linearGradient>
+</defs>
+</svg>
